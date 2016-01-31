@@ -1,3 +1,5 @@
+# ustreasuries
+
 This is an R-language package that provides Constant Maturity Treasury (CMT) rates for the US Treasury yield curve for every business day from January 1962 to the most-recently completed business day; as the Treasury Department adds data to their feed it is available to the users of this package in real time.
 
 ## Functions
