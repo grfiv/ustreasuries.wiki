@@ -1,4 +1,4 @@
-APY Definition
+## APY Definition
 ---------------------------
 **CMT yields represent "bond equivalent yields" for securities that pay semiannual
 interest, expressed on a simple annualized basis**.  This is consistent
