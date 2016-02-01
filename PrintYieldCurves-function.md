@@ -1,7 +1,9 @@
 Given the data returned by the `USTreasuryRates` function, `PrintYieldCurves` will produce a plot of one or more yield curves for dates you specify.
 
-This code, entered at noon on Feb 1, 2016:
 ```
+Sys.Date()
+#> [1] "2016-02-01"
+
 library(ustreasuries)
 all_data = USTreasuryRates()
 
@@ -15,5 +17,4 @@ PrintYieldCurves(last_three_years,
                  rows  = rows,
                  title = "Yield Curves For The Last Three Years")
 ``` 
-produced this graph:
 ![Yearly Yield Curves](http://www.georgefisher.com/images/last_three_years_YC.png)
