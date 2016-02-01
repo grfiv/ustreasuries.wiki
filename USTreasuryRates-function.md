@@ -30,7 +30,7 @@ Variables not shown: BC_5YEAR (dbl), BC_7YEAR (dbl), BC_10YEAR (dbl), BC_20YEAR
 
 The ending date is always the most-recently-completed business day as you can see in the code sample above: 2016-02-01 was a Monday and 2016-01-29 was the previous Friday.
 
-The start dates for each of the columns do not all start exactly on the first business day of January 1962; rates for date prior to these are given as `NA`: 
+The start dates for each of the columns do not all start exactly on the first business day of January 1962; rates for dates prior to these are given as `NA`: 
 
 M01 2001-07-31   
 M03 1982-01-04   
