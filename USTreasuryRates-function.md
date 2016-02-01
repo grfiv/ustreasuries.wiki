@@ -32,16 +32,16 @@ The ending date is always the most-recently-completed business day.
 
 The start dates for each of the columns do not all start exactly on the first business day of January 1962. 
 
-M01 2001-07-31
-M03 1982-01-04
-M06 1982-01-04
-Y01 1962-01-02
-Y02 1976-06-01
-Y03 1962-01-02
-Y05 1962-01-02
-Y07 1969-07-01
-Y10 1962-01-02
-Y20 1993-10-01
-Y30 1977-02-15
+M01 2001-07-31   
+M03 1982-01-04   
+M06 1982-01-04   
+Y01 1962-01-02   
+Y02 1976-06-01   
+Y03 1962-01-02   
+Y05 1962-01-02   
+Y07 1969-07-01   
+Y10 1962-01-02   
+Y20 1993-10-01   
+Y30 1977-02-15   
 
 Furthermore, some random points are missing (NA): for example, the 20-year stopped trading for a while during a fleeting budget surplus.
