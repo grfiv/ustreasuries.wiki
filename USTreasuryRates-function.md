@@ -45,3 +45,30 @@ Y20 1993-10-01
 Y30 1977-02-15   
 
 Furthermore, some random points are missing (NA): for example, the 20-year stopped trading for a while during a fleeting budget surplus.
+
+### Code Sample
+
+```
+> library(ustreasuries)
+> all_data = USTreasuryRates()
+> max_idx  <- which.max(all_data$BC_10YEAR)
+> max_rate <- all_data$BC_10YEAR[max_idx]
+> max_date <- all_data$NEW_DATE[max_idx]
+> 
+> min_idx  <- which.min(all_data$BC_10YEAR)
+> min_rate <- all_data$BC_10YEAR[min_idx]
+> min_date <- all_data$NEW_DATE[min_idx]
+> 
+> x_label <- paste0("Max: ",max_rate," (",max_date,"), ",
++                   "Min: ",min_rate," (",min_date,")")
+> 
+> plot(1:nrow(all_data), all_data$BC_10YEAR,
++      xaxt="n", xlab=x_label, ylab='Interest Rates',
++      pch = ".",cex=1.5,
++      main="10-Year US Treasury Yields")
+> grid()
+> 
+> label_vec <- c(1, max_idx, min_idx, nrow(all_data))
+> axis(1, at=label_vec, labels=all_data$NEW_DATE[label_vec])
+> abline(v=label_vec)
+```
