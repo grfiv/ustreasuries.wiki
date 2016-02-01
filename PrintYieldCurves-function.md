@@ -1,5 +1,10 @@
 Given the data returned by the `USTreasuryRates` function, `PrintYieldCurves` will produce a plot of one or more yield curves for dates you specify.
 
+```
+foo
+oof
+```
+
 `library(ustreasuries)   `
 
 `all_data = USTreasuryRates()   `
