@@ -9,6 +9,8 @@ See the [[PrintYieldCurves function]] page for an example of what you can do wit
 ### Code sample
 
 ```
+> Sys.Date()
+[1] "2016-02-01"
 > library(ustreasuries)
 > all_data = USTreasuryRates()
 > tail(all_data)
