@@ -72,3 +72,5 @@ Furthermore, some random points are missing (NA): for example, the 20-year stopp
 > axis(1, at=label_vec, labels=all_data$NEW_DATE[label_vec])
 > abline(v=label_vec)
 ```
+
+![10-Year Rates](http://www.georgefisher.com/images/ten_year_yields.png)
