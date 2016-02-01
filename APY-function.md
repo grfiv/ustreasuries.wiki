@@ -24,6 +24,16 @@ And, expressed as a percent:
 
                                           APY =  8.16%
 
+Example Code
+----------   
+```
+> library(ustreasuries)
+> CMT = c(7.87, 7.92, 7.91, 7.92, 7.92, 7.92)
+> APY(CMT, percent=TRUE)
+[1] 0.08024842 0.08076816 0.08066420 0.08076816 0.08076816 0.08076816
+```
+
+
 References
 ----------
 Daily Treasury Yield Curve Rates   
@@ -37,12 +47,3 @@ https://www.treasury.gov/resource-center/data-chart-center/interest-rates/Pages/
 
 Selected historical average rates are available from the FRB at   
 http://www.federalreserve.gov/datadownload/Choose.aspx?rel=H15
-
-Example Code
-----------   
-```
-> library(ustreasuries)
-> CMT = c(7.87, 7.92, 7.91, 7.92, 7.92, 7.92)
-> APY(CMT, percent=TRUE)
-[1] 0.08024842 0.08076816 0.08066420 0.08076816 0.08076816 0.08076816
-```
