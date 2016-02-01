@@ -74,3 +74,4 @@ Furthermore, some random points are missing (NA): for example, the 20-year stopp
 ```
 
 ![10-Year Rates](http://www.georgefisher.com/images/ten_year_yields.png)
+
