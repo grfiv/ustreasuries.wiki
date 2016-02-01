@@ -28,7 +28,7 @@ Variables not shown: BC_5YEAR (dbl), BC_7YEAR (dbl), BC_10YEAR (dbl), BC_20YEAR
 
 ### Starting Dates
 
-The ending date is always the most-recently-completed business day.
+The ending date is always the most-recently-completed business day as you can see in the code sample above.
 
 The start dates for each of the columns do not all start exactly on the first business day of January 1962. 
 
