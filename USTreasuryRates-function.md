@@ -1,6 +1,6 @@
-This function returns an R data.frame with one row per day and columns for the date and the rates for points on the yield curve from 1 month to 30 years.
+This function returns an R data.frame with one row per day and columns for the date and the rates for points on the yield curve from 1 month to 30 years; sorted in descending order by date.
 
-The rate data is in "percent" format: 7.82, for instance, which indicates 7.82% or 0.0782
+The rate data is in "percent" format: 7.82, for instance, indicates 7.82% or 0.0782
 
 See the [[PrintYieldCurves function]] page for an example of what you can do with the data.
 
