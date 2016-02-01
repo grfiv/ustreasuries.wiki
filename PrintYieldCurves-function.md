@@ -1,8 +1,8 @@
 Given the data returned by the `USTreasuryRates` function, `PrintYieldCurves` will produce a plot of one or more yield curves for dates you specify.
 
 ```
-Sys.Date()
-#> [1] "2016-02-01"
+format(Sys.Date(), "%A %B %d, %Y")
+#> [1] "Monday February 01, 2016"
 
 library(ustreasuries)
 all_data = USTreasuryRates()
