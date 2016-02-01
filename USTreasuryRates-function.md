@@ -4,7 +4,7 @@ The rate data is in "percent" format: 7.82, for instance, which indicates 7.82% 
 
 See the [[PrintYieldCurves function]] page for an example of what you can do with the data.
 
-### Code Sample
+### Data Sample
 
 ```
 > Sys.Date()
@@ -28,7 +28,7 @@ Variables not shown: BC_5YEAR (dbl), BC_7YEAR (dbl), BC_10YEAR (dbl), BC_20YEAR
 
 ### Starting Dates
 
-The ending date is always the most-recently-completed business day as you can see in the code sample above: 2016-02-01 was a Monday and 2016-01-29 was the previous Friday.
+The ending date is always the most-recently-completed business day as you can see in the data sample above: 2016-02-01 was a Monday and 2016-01-29 was the previous Friday.
 
 The start dates for each of the columns do not all start exactly on the first business day of January 1962; rates for dates prior to these are given as `NA`: 
 
