@@ -73,5 +73,4 @@ Furthermore, some random points are missing (NA): for example, the 20-year stopp
 > abline(v=label_vec)
 ```
 
-![10-Year Rates](http://www.georgefisher.com/images/ten_year_yields.png)
-
+![10-Year Yields](http://www.georgefisher.com/images/ten_year_yields_no2.png)
