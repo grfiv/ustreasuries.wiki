@@ -15,7 +15,5 @@ PrintYieldCurves(last_three_years,
                  rows  = rows,
                  title = "Yield Curves For The Last Three Years")
 ``` 
-
-produced this graph at noon on Feb 1, 2016:
-
+produced this graph:
 ![Yearly Yield Curves](http://www.georgefisher.com/images/last_three_years_YC.png)
