@@ -6,3 +6,5 @@ This is an R-language package that provides Constant Maturity Treasury (CMT) rat
 [[USTreasuryRates function]]   
 
 [[PrintYieldCurves function]]
+
+[[APY function]]
