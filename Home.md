@@ -13,4 +13,5 @@ In addition, drawing primarily on Hull, 7th edition *ustreasuries* includes all 
 
 [[CMT Definition]]
 
-[[Options Pricing]]
+[[Utility Functions]]
+
