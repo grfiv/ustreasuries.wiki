@@ -4,7 +4,7 @@ This is an R-language package that provides Constant Maturity Treasury (CMT) rat
 
 In addition, drawing primarily on Hull, 7th edition *ustreasuries* includes all of the options-pricing models, all the greeks and a number of utility functions.
 
-## Functions
+## Treasury Rates
 [[USTreasuryRates function]]   
 * [[CMT Definition]]
 
@@ -12,7 +12,7 @@ In addition, drawing primarily on Hull, 7th edition *ustreasuries* includes all 
 
 [[APY function]]
 
-
+## Derivative Pricing
 
 [[Utility Functions]]
 
