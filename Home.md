@@ -14,7 +14,7 @@ In addition, drawing primarily on **[Hull, 7th edition](http://raudys.com/kursas
 
 ## Derivative Pricing
 
-[[Utility Functions]]
-
 [[Black Scholes Merton]]
+
+[[Utility Functions]]
 
