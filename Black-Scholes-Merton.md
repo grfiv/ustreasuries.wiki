@@ -5,17 +5,16 @@ library(ustreasuries)
 * **EuroPut** Calculate the price of a European put option with or without dividends
 ```
 # Hull 7th edition Ch 13 P 294
-Stock     <- 42
-Exercise  <- 40
-Time      <- 0.50
-Interest  <- 0.10
-Yield     <- 0
-sigma     <- 0.20
+Stock     <- 42    # S_0
+Exercise  <- 40    # K
+Time      <- 0.50  # T
+Interest  <- 0.10  # r
+Yield     <- 0     # q
+sigma     <- 0.20  
 
 ans_c <- EuroCall(Stock, Exercise, Time, Interest, Yield, sigma)
 ans_p <- EuroPut(Stock, Exercise, Time, Interest, Yield, sigma)
 
-writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_c,2)))
-#> c = 4.76, p = 4.76
+writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
+#> c = 4.76, p = 0.81
 ```
-* **EuroPut** Calculate the price of a European put option with or without dividends
