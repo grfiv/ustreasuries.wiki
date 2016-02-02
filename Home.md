@@ -6,12 +6,13 @@ In addition, drawing primarily on Hull, 7th edition *ustreasuries* includes all 
 
 ## Functions
 [[USTreasuryRates function]]   
+* [[CMT Definition]]
 
 [[PrintYieldCurves function]]
 
 [[APY function]]
 
-[[CMT Definition]]
+
 
 [[Utility Functions]]
 
