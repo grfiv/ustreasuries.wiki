@@ -11,8 +11,10 @@ Time      <- 0.50
 Interest  <- 0.10
 Yield     <- 0
 sigma     <- 0.20
+
 ans_c <- EuroCall(Stock, Exercise, Time, Interest, Yield, sigma)
 ans_p <- EuroPut(Stock, Exercise, Time, Interest, Yield, sigma)
+
 writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_c,2)))
 #> c = 4.76, p = 4.76
 ```
