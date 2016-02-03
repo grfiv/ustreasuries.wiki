@@ -126,6 +126,15 @@ Exercise <- 15 # K
 IntrinsicValueCall(Stock, Exercise) # 10
 #> [1] 10
 ```
+*  **IntrinsicValuePut** The in-the-money portion of a put option's premium
+```
+# Investopia: Intrinsic Value
+# http://www.investopedia.com/terms/i/intrinsicvalue.asp
+Stock    <- 15 # S_0
+Exercise <- 25 # K
+IntrinsicValuePut(Stock, Exercise) # 10
+#> [1] 10
+```
 
 See https://github.com/grfiv/BlackScholesMerton for these functions written in Python and Excel VBA   
 See also http://www.philadelphia-reflections.com/topic/230.htm
