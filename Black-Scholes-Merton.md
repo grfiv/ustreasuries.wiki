@@ -116,3 +116,29 @@ round(gamma, 3) # 0.066
 ```
 ![Gamma plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/gamma.png)
 
+---------------------------------------------------------------------------------------------
+-------------------------
+
+* **Vega** the sensitivity to changes in the volatility of the underlying
+```
+# Hull, 7th edition Ch 17 p 375
+Stock    <- 49     # S_0
+Exercise <- 50     # K
+Time     <- 20/52  # T
+Interest <- 0.05   # r
+Yield    <- 0      # q
+sigma    <- 0.20
+
+vega <- Vega(Stock, Exercise, Time, Interest, Yield, sigma)
+
+writeLines(paste0("The value of Vega is ", round(vega,1),   "\n",
+"Therefore, a 1% change in the volatility from 20% to 21%", "\n",
+"will raise the price of the option by this amount:",       "\n",
+"1% x ", round(vega,1), " = ", round((0.01 * vega), 3),
+", from ", Stock, " to ", Stock+round((0.01 * vega), 3)))
+#> The value of Vega is 12.1
+#> Therefore, a 1% change in the volatility from 20% to 21%
+#> will raise the price of the option by this amount:
+#> 1% x 12.1 = 0.121, from 49 to 49.121
+```
+
