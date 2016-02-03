@@ -142,3 +142,7 @@ writeLines(paste0("The value of Vega is ", round(vega,1),   "\n",
 #> 1% x 12.1 = 0.121, from 49 to 49.121
 ```
 
+![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/vegaprice.png)
+
+![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/vegasigma.png)
+
