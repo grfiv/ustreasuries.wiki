@@ -106,3 +106,4 @@ gamma <- OptionGamma(Stock, Exercise, Time, Interest, Yield, sigma)
 round(gamma, 3) # 0.066
 #> [1] 0.066
 ```
+![Gamma plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/gamma.png)
