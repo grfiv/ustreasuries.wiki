@@ -23,7 +23,7 @@ writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
 --------------------
 # Greeks
 
-## Relationship between Delta, Theta and Gamma
+### Relationship between Delta, Theta and Gamma
 ![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/DeltaThetaGamma.png)
 
 * **DeltaCall** Amount call-option price changes given a change in asset price
