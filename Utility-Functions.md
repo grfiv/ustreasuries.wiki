@@ -117,6 +117,15 @@ ForwardPrice(Spot, Time, Interest, Yield, Income)
 #> [1] 25.76645
 ```
 *  **ForwardRate** Forward rate from Time1 to Time2 (discrete compounding)
+*  **IntrinsicValueCall** The in-the-money portion of a call option's premium
+```
+# Investopia: Intrinsic Value
+# http://www.investopedia.com/terms/i/intrinsicvalue.asp
+Stock    <- 25 # S_0
+Exercise <- 15 # K
+IntrinsicValueCall(Stock, Exercise) # 10
+#> [1] 10
+```
 
 See https://github.com/grfiv/BlackScholesMerton for these functions written in Python and Excel VBA   
 See also http://www.philadelphia-reflections.com/topic/230.htm
