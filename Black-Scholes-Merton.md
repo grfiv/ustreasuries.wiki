@@ -107,3 +107,5 @@ round(gamma, 3) # 0.066
 #> [1] 0.066
 ```
 ![Gamma plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/gamma.png)
+
+$\Theta + \frac{1}{2} \sigma^2 S^2 \Gamma = r \Pi$
