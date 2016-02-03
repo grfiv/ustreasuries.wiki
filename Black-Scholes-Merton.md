@@ -55,6 +55,7 @@ writeLines(paste0("Delta put: when the asset price changes by Delta_S,\n",
 #>                the option price changes by Delta_S*-0.478
 #> Delta put = Delta call - 1? TRUE
 ```
+![Delta plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/deltaplot.png)
 * **ThetaCall** the decay in the value of a call or a portfolio of calls as time passes
 ```
 # Hull, 7th edition Ch 17 p 367
