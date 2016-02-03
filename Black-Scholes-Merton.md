@@ -18,3 +18,18 @@ ans_p <- EuroPut(Stock, Exercise, Time, Interest, Yield, sigma)
 writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
 #> c = 4.76, p = 0.81
 ```
+* **DeltaCall** Amount call-option price changes given a change in asset price
+```
+# Hull, 7th edition Ch 17 p 363
+Stock    <- 49
+Exercise <- 50
+Time     <- 20/52
+Interest <- 0.05
+Yield    <- 0
+sigma    <- 0.20
+ans <- DeltaCall(Stock, Exercise, Time, Interest, Yield, sigma)
+writeLines(paste0("Delta call: when the asset price changes by Delta_S,\n",
+                  "                the option price changes by Delta_S*",round(ans, 3)))
+#> Delta call: when the asset price changes by Delta_S,
+#>                 the option price changes by Delta_S*0.522
+```
