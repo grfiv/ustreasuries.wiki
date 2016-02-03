@@ -19,7 +19,7 @@ writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
 #> c = 4.76, p = 0.81
 ```
 ## Relationship between Delta, Theta and Gamma
-![](http://www.sciweavers.org/tex2img.php?eq=%5CTheta%20%2B%20%5Cfrac%7B1%7D%7B2%7D%20%5Csigma%5E2%20S%5E2%20%5CGamma%20%3D%20r%20%5CPi&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/DeltaThetaGamma.png)
 
 * **DeltaCall** Amount call-option price changes given a change in asset price
 ```
