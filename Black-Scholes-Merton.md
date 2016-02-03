@@ -72,19 +72,19 @@ thcall <- ThetaCall(Stock, Exercise, Time, Interest, Yield, sigma)
 thput  <- ThetaPut(Stock, Exercise, Time, Interest, Yield, sigma)
 
 rKe    <- Interest * Exercise * exp(-Interest*Time)
-#--------------------------------------------------------------------
+#----------------------------------------------------------------
 
 writeLines(paste0("ThetaCall:        ", round(thcall, 2), "\n",
                   "ThetaPut:         ", round(thput, 2),   "\n",
-                  "per calendar day: ", round(thput/365, 4), " (put)", "\n",
-                  "per trading day:  ", round(thput/252, 4), " (put)", "\n\n",
+                  "per calendar day: ", round(thcall/365, 4), " (call)", "\n",
+                  "per trading day:  ", round(thcall/252, 4), " (call)", "\n\n",
     "ThetaPut is always greater than ThetaCall by an amount rKe:", "\n",
     "Diff: ",thput-thcall,"\n",
     "rKe:  ",rKe))
 #> ThetaCall:        -4.31
 #> ThetaPut:         -1.85
-#> per calendar day: -0.0051 (put)
-#> per trading day:  -0.0074 (put)
+#> per calendar day: -0.0118 (call)
+#> per trading day:  -0.0171 (call)
 #> 
 #> ThetaPut is always greater than ThetaCall by an amount rKe:
 #> Diff: 2.45238240590051
