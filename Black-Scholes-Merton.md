@@ -18,6 +18,11 @@ ans_p <- EuroPut(Stock, Exercise, Time, Interest, Yield, sigma)
 writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
 #> c = 4.76, p = 0.81
 ```
+
+-------------------------------------------------------------------------------------------------
+--------------------
+# Greeks
+
 ## Relationship between Delta, Theta and Gamma
 ![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/DeltaThetaGamma.png)
 
