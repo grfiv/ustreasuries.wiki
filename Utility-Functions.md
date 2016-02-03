@@ -135,6 +135,15 @@ Exercise <- 25 # K
 IntrinsicValuePut(Stock, Exercise) # 10
 #> [1] 10
 ```
+*  **InTheMoneyCall** Is a call option in the money?
+```
+# http://www.call-options.com/in-the-money.html
+Stock    <- 37.75     # S_0
+Exercise <- 35        # K
+
+InTheMoneyCall(Stock, Exercise)  # TRUE
+#> [1] TRUE
+```
 
 See https://github.com/grfiv/BlackScholesMerton for these functions written in Python and Excel VBA   
 See also http://www.philadelphia-reflections.com/topic/230.htm
