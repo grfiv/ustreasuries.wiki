@@ -27,7 +27,9 @@ Time     <- 20/52  # T
 Interest <- 0.05   # r
 Yield    <- 0      # q
 sigma    <- 0.20
+
 ans <- DeltaCall(Stock, Exercise, Time, Interest, Yield, sigma)
+
 writeLines(paste0("Delta call: when the asset price changes by Delta_S,\n",
                   "                the option price changes by Delta_S*",round(ans, 3)))
 #> Delta call: when the asset price changes by Delta_S,
