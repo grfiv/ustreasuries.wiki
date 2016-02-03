@@ -144,6 +144,15 @@ Exercise <- 35        # K
 InTheMoneyCall(Stock, Exercise)  # TRUE
 #> [1] TRUE
 ```
+*  **InTheMoneyPut** Is a put option in the money?
+```
+# http://www.call-options.com/in-the-money.html
+Stock    <- 35     # S_0
+Exercise <- 37.50  # K
+
+InTheMoneyPut(Stock, Exercise)  # TRUE
+#> [1] TRUE
+```
 
 See https://github.com/grfiv/BlackScholesMerton for these functions written in Python and Excel VBA   
 See also http://www.philadelphia-reflections.com/topic/230.htm
