@@ -21,11 +21,11 @@ writeLines(paste0("c = ", round(ans_c,2), ", p = ", round(ans_p,2)))
 * **DeltaCall** Amount call-option price changes given a change in asset price
 ```
 # Hull, 7th edition Ch 17 p 363
-Stock    <- 49
-Exercise <- 50
-Time     <- 20/52
-Interest <- 0.05
-Yield    <- 0
+Stock    <- 49     # S_0
+Exercise <- 50     # K
+Time     <- 20/52  # T
+Interest <- 0.05   # r
+Yield    <- 0      # q
 sigma    <- 0.20
 ans <- DeltaCall(Stock, Exercise, Time, Interest, Yield, sigma)
 writeLines(paste0("Delta call: when the asset price changes by Delta_S,\n",
