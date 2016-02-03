@@ -146,3 +146,24 @@ writeLines(paste0("The value of Vega is ", round(vega,1),   "\n",
 
 ![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/vegasigma.png)
 
+* **RhoCall** the sensitivity to changes in the risk-free rate of return
+* **RhoPut** the sensitivity to changes in the risk-free rate of return
+```
+# Hull, 7th edition Ch 17 p 376
+Stock    <- 49     # S_0
+Exercise <- 50     # K
+Time     <- 20/52  # T
+Interest <- 0.05   # r
+Yield    <- 0      # q
+sigma    <- 0.20
+
+rhocall <- RhoCall(Stock, Exercise, Time, Interest, Yield, sigma)
+rhoput  <- RhoPut(Stock, Exercise, Time, Interest, Yield, sigma)
+
+writeLines(paste0("RhoCall:  ", round(rhocall, 2), "\n",
+                  "RhoPut:  ", round(rhoput, 2)))
+#> RhoCall:  8.91
+#> RhoPut:  -9.96
+```
+
+![](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/rhoprice.png)
