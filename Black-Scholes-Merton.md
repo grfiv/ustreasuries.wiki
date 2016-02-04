@@ -28,7 +28,7 @@ Time       <- 0.25   # T
 Interest   <- 0.10   # r
 Yield      <- 0      # q
 Call_price <- 1.875
-Put_price <- 1.875
+Put_price  <- 1.875
 
 callvol <- EuroCallVol(Stock, Exercise, Time, Interest, Yield, Call_price)
 putvol  <- EuroPutVol(Stock, Exercise, Time, Interest, Yield, Put_price)
