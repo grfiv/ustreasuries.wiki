@@ -1,5 +1,10 @@
 ```
 library(ustreasuries)
+#> 
+#> Attaching package: 'ustreasuries'
+#> The following object is masked from 'package:stats':
+#> 
+#>     Gamma
 ```
 
 *  **CAGRd** Calculate discrete Compound Annual Growth Rate
