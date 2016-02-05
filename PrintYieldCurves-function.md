@@ -5,7 +5,7 @@ format(Sys.Date(), "%A %B %d, %Y")
 #> [1] "Monday February 01, 2016"
 
 library(ustreasuries)
-all_data = USTreasuryRates()
+all_data = CMTrates()
 
 last_three_years <- dplyr::filter(all_data,
                                     all_data$NEW_DATE>=Sys.Date()-365*3 &
