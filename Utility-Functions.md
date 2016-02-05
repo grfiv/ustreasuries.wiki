@@ -7,7 +7,7 @@ library(ustreasuries)
 #>     Gamma
 ```
 
-*  **CAGRd** Calculate discrete Compound Annual Growth Rate
+*  **CAGR** Calculate Compound Annual Growth Rate
 ```
 # From Wikipedia
 # https://en.wikipedia.org/wiki/Compound_annual_growth_rate#Example
@@ -16,7 +16,7 @@ Starting_value  <- 9000
 Ending_Value    <- 13000
 Number_of_years <- 3
 
-ans <- CAGRd(Starting_value, Ending_Value, Number_of_years)
+ans <- CAGR(Starting_value, Ending_Value, Number_of_years)
 
 writeLines(paste0(round(ans*100, 0), "%"))
 #> 13%
