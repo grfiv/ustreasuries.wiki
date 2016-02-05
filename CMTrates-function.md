@@ -10,7 +10,7 @@ See the [[PrintYieldCurves function]] page for an example of what you can do wit
 > Sys.Date()
 [1] "2016-02-01"
 > library(ustreasuries)
-> all_data = USTreasuryRates()
+> all_data = CMTrates()
 > tail(all_data)
 Source: local data frame [6 x 14]
 
@@ -50,7 +50,7 @@ Furthermore, some random points are missing (NA): for example, the 20-year stopp
 
 ```
 > library(ustreasuries)
-> all_data = USTreasuryRates()
+> all_data = CMTrates()
 > max_idx  <- which.max(all_data$BC_10YEAR)
 > max_rate <- all_data$BC_10YEAR[max_idx]
 > max_date <- all_data$NEW_DATE[max_idx]
