@@ -1,5 +1,10 @@
 ```
 library(ustreasuries)
+#> 
+#> Attaching package: 'ustreasuries'
+#> The following object is masked from 'package:stats':
+#> 
+#>     Gamma
 ```
 * **EuroCall** Calculate the price of a European call option with or without dividends
 * **EuroPut** Calculate the price of a European put option with or without dividends
