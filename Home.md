@@ -5,7 +5,7 @@ An R-language package that provides Constant Maturity Treasury (CMT) rates for t
 In addition, drawing primarily on **[Hull, 7th edition](http://raudys.com/kursas/Options,%20Futures%20and%20Other%20Derivatives%207th%20John%20Hull.pdf)**, *ustreasuries* includes all of the options-pricing models, all the greeks and a number of utility functions.
 
 ## Treasury Rates
-[[USTreasuryRates function]]   
+[[CMTrates function]]   
 * [[CMT Definition]]
 
 [[PrintYieldCurves function]]
