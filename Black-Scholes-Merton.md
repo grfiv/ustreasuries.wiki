@@ -120,7 +120,7 @@ writeLines(paste0("ThetaCall:        ", round(thcall, 2),                "\n",
 ```
 ![Theta plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/thetacall.png)
 
-* **OptionGamma** the change in Delta with respect to asset price
+* **Gamma** the change in Delta with respect to asset price
 ```
 # Hull, 7th edition Ch 17 p 371,2
 Stock    <- 49     # S_0
@@ -130,10 +130,9 @@ Interest <- 0.05   # r
 Yield    <- 0      # q
 sigma    <- 0.20
 
-gamma <- OptionGamma(Stock, Exercise, Time, Interest, Yield, sigma)
+gamma <- Gamma(Stock, Exercise, Time, Interest, Yield, sigma)
 round(gamma, 3) # 0.066
-#> [1] 0.066
-```
+#> [1] 0.066```
 ![Gamma plot](https://github.com/grfiv/ustreasuries/blob/master/Wiki_images/gamma.png)
 
 ---------------------------------------------------------------------------------------------
