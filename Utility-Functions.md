@@ -12,12 +12,18 @@ library(ustreasuries)
 PV    <- 9000
 FV    <- 13000
 years <- 3
+
+# geometric
+# =========
 (geometric  <- CAGR(9000, 13000, years, type="geometric"))
 #> [1] 0.1304038
-(continuous <- CAGR(9000, 13000, years, type="continuous"))
-#> [1] 0.1225749
 9000 * (1 + geometric) ** years
 #> [1] 13000
+
+# continuous
+# ==========
+(continuous <- CAGR(9000, 13000, years, type="continuous"))
+#> [1] 0.1225749
 9000 * exp(continuous * years)
 #> [1] 13000
 ```
