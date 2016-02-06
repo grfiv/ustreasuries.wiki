@@ -9,17 +9,17 @@ library(ustreasuries)
 
 *  **CAGR** Calculate Compound Annual Growth Rate
 ```
-# From Wikipedia
-# https://en.wikipedia.org/wiki/Compound_annual_growth_rate#Example
-
-Starting_value  <- 9000
-Ending_Value    <- 13000
-Number_of_years <- 3
-
-ans <- CAGR(Starting_value, Ending_Value, Number_of_years)
-
-writeLines(paste0(round(ans*100, 0), "%"))
-#> 13%
+PV    <- 9000
+FV    <- 13000
+years <- 3
+(geometric  <- CAGR(9000, 13000, years, type="geometric"))
+#> [1] 0.1304038
+(continuous <- CAGR(9000, 13000, years, type="continuous"))
+#> [1] 0.1225749
+9000 * (1 + geometric) ** years
+#> [1] 13000
+9000 * exp(continuous * years)
+#> [1] 13000
 ```
 *  **r_continuous** Convert from discrete to continuous CAGR
 ```
