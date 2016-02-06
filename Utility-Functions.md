@@ -53,6 +53,29 @@ PV * (1 + discrete / freq) ** (freq * years)
 PV * exp(continuous * years)
 #> [1] 13000
 ```
+* **discount_factor** Calculate discount factor Z(t, T)
+```
+PV    <- 9000
+FV    <- 13000
+years <- 3
+freq  <- 2   # compounding frequency = 2 => semi-annual
+
+(continuous <- CAGR(PV, FV, years, type="continuous"))
+#> [1] 0.1225749
+(discrete   <- r_discrete(continuous, freq))
+#> [1] 0.126409
+
+(df_continuous <- discount_factor(continuous,  years))
+#> [1] 0.6923077
+
+(df_discrete   <- discount_factor(discrete,  years, freq))
+#> [1] 0.6923077
+
+FV * df_continuous
+#> [1] 9000
+FV * df_discrete
+#> [1] 9000
+```
 *  **CallParity** Convert from a put-option price using put/call parity
 *  **PutParity** Convert from a call-option price using put/call parity
 ```
