@@ -7,7 +7,7 @@ library(ustreasuries)
 #>     Gamma
 ```
 
-*  **CAGR** Calculate Compound Annual Growth Rate
+*  **CAGR** Calculate Compound Annual Growth Rates
 ```
 PV    <- 9000
 FV    <- 13000
