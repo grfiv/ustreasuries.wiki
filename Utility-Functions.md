@@ -27,16 +27,13 @@ years <- 3
 9000 * exp(continuous * years)
 #> [1] 13000
 ```
-*  **r_continuous** Convert from discrete to continuous CAGR
+*  **r_continuous** Convert from discrete to continuous
 ```
-# Hull 7th edition Ch 5 P 107
-r_d                          <- 0.04
-compounding_periods_per_year <- 2
+discrete <- 0.04
+freq     <- 2     # 4% compounded semi annually
 
-ans <- r_continuous(r_d, compounding_periods_per_year)
-
-writeLines(paste0(round(ans,4)))
-#> 0.0396
+(continuous <- r_continuous(discrete, freq))
+#> [1] 0.03960525
 ```
 *  **r_discrete** Convert from continuous to discrete
 ```
@@ -45,15 +42,15 @@ FV    <- 13000
 years <- 3
 freq  <- 2   # compounding frequency = 2 => semi-annual
 
-(r_continuous <- CAGR(PV, FV, years, type="continuous"))
+(continuous <- CAGR(PV, FV, years, type="continuous"))
 #> [1] 0.1225749
-(r_discrete   <- r_discrete(r_continuous, freq))
+(discrete   <- r_discrete(continuous, freq))
 #> [1] 0.126409
 
-PV * (1 + r_discrete / freq) ** (freq * years)
+PV * (1 + discrete / freq) ** (freq * years)
 #> [1] 13000
 
-PV * exp(r_continuous * years)
+PV * exp(continuous * years)
 #> [1] 13000
 ```
 *  **CallParity** Convert from a put-option price using put/call parity
